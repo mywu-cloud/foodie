@@ -12,6 +12,11 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <title>{title} | 台灣美食通</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#2F5DA8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
     <link
@@ -22,7 +27,8 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
   <body>
     <div class="page">
       <header class="site-header">
-        <a href="/" class="brand">
+        <a href="/" class="brand" aria-label="台灣美食通 首頁">
+          <img class="brand-mark" src="/brand/mark.svg" alt="" width="46" height="44" />
           <span class="brand-name">台灣美食通</span>
           <span class="brand-kicker">TAIWAN GOURMET</span>
         </a>
@@ -38,7 +44,10 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
         <slot />
       </main>
       <footer class="site-footer">
-        <span class="brand-name">台灣美食通</span>
+        <span class="footer-brand">
+          <img class="brand-mark" src="/brand/mark.svg" alt="" width="29" height="28" />
+          <span class="brand-name">台灣美食通</span>
+        </span>
         <div class="footer-links">
           <a href="/about-data/">資料來源與分級說明</a>
         </div>
@@ -116,7 +125,7 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
   }
   .brand {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     gap: 12px;
     color: var(--text-primary);
   }
@@ -128,6 +137,12 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
     font-weight: 900;
     font-size: 22px;
     letter-spacing: 1px;
+  }
+  .brand-mark {
+    display: block;
+    height: 44px;
+    width: auto;
+    flex-shrink: 0;
   }
   .brand-kicker {
     font-size: 12px;
@@ -177,6 +192,14 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
     font-size: 13px;
     color: var(--text-muted);
   }
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .site-footer .brand-mark {
+    height: 28px;
+  }
   .site-footer .brand-name {
     font-size: 16px;
     color: var(--text-primary);
@@ -203,6 +226,9 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
     .site-header nav {
       gap: 16px;
       font-size: 13px;
+    }
+    .site-header .brand-mark {
+      height: 36px;
     }
     main {
       padding: 0 20px 64px;
