@@ -1,0 +1,23 @@
+{
+  "urlId": "tnn-cookie",
+  "name": "名坂奇洋菓子",
+  "regionId": "tainan",
+  "districtId": "tainan-dongqu",
+  "categoryId": "dessert",
+  "subcategoryId": "",
+  "tierId": "must-eat",
+  "coverImage": "/images/restaurants/20261129_141730_v_lm4_c_1020p.webp",
+  "gallery": [
+    "/images/restaurants/20261129_142812_v_lm4_1020p.webp"
+  ],
+  "description": "2007年，以專注於夏威夷豆塔的製作而聞名，成為台南知名伴手禮名店。2020年在台南東區打造了華麗的公主風甜點店，販售咖啡茶品、冰淇淋、法式甜點、常溫蛋糕、伴手禮等。手工蕾絲薄餅（Crêpe Dentelle）或捲心可麗餅乾，非常熱銷，有巧克力、肉鬆、花生口味。蕾絲薄餅是法國相當著名的經典甜點，運用薄烤可麗餅捲製而成的烘焙點心，層次豐富、口感酥脆。",
+  "address": "701臺南市東區南聖里裕信路321號",
+  "phone": "06 331 6728",
+  "openingHours": "09:00–19:30",
+  "priceRange": "$$",
+  "tags": [],
+  "lat": null,
+  "lng": null,
+  "editorNote": "",
+  "lastReviewedAt": "2026-11-29"
+}
