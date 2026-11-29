@@ -48,10 +48,12 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
           <img class="brand-mark" src="/brand/mark.svg" alt="" width="29" height="28" />
           <span class="brand-name">台灣美食通</span>
         </span>
-        <div class="footer-links">
-          <a href="/about-data/">資料來源與分級說明</a>
+        <div class="footer-bottom">
+          <p>店家由編輯團隊建檔，基本資料參考 Google 地圖查證，分級由編輯評定。© {new Date().getFullYear()} 台灣美食通</p>
+          <div class="footer-links">
+            <a href="/about-data/">資料來源與分級說明</a>
+          </div>
         </div>
-        <p>店家由編輯團隊建檔，基本資料參考 Google 地圖查證，分級由編輯評定。© {new Date().getFullYear()} 台灣美食通</p>
       </footer>
     </div>
   </body>
@@ -211,10 +213,16 @@ const { title, description = '台灣分區分類分級美食查詢' } = Astro.pr
   .footer-links a {
     color: var(--text-muted);
   }
-  .site-footer p {
+  .footer-bottom {
     width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+  .site-footer p {
     margin: 0;
-    order: 3;
   }
 
   @media (max-width: 720px) {
