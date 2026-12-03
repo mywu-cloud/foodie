@@ -5,12 +5,24 @@
   "districtId": "kaohsiung-sanmin",
   "categoryId": "coffee",
   "subcategoryId": "specialty-coffee",
-  "tierId": "unrated",
+  "tierId": "must-eat",
+  "coverImage": "/images/restaurants/20261203_152827_門口_v_lm4_ce_1020p.webp",
+  "gallery": [
+    "/images/restaurants/20261203_144545_2026_百名店_v_lm4_ce_1020p.webp",
+    "/images/restaurants/20261203_144813_冷萃_v_lm4_ce_1020p.webp",
+    "/images/restaurants/20261203_144945_冷萃-latte_v_lm4_ce_1020p.webp",
+    "/images/restaurants/20261203_145033_latte_v_lm4_ce_1020p.webp"
+  ],
+  "description": "獲選2026世界咖啡百大名店第46名。冰萃咖啡風味平衡，熱拿鐵，咖啡味稍淡奶味稍重，但奶泡細緻滑順，均為水準之上。店面不大，作爲數不多，但是有很厲害的義式咖啡機和烘豆機。",
   "address": "高雄市三民區懷安街113號",
-  "openingHours": "10:00–17:30（週一公休）",
+  "phone": "",
+  "openingHours": "10:00–17:30（星期日、一 休息）",
+  "priceRange": "$$",
   "tags": [
     "Coffee"
   ],
-  "description": "Coffee",
-  "lastReviewedAt": "2026-11-23"
+  "lat": null,
+  "lng": null,
+  "editorNote": "",
+  "lastReviewedAt": "2026-12-03"
 }
